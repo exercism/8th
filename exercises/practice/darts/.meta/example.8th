@@ -1,8 +1,7 @@
 \ Courtesy @ron at https://8th-dev.com/forum/index.php/topic,2713.0.html
 
-with: n
 : distance \ x y -- n
-  sqr swap sqr + sqrt ;
+  dup n:* swap dup n:* n:+ n:sqrt ;
 
 : score \ n -- n
   dup 10 > if drop 0 ;then
